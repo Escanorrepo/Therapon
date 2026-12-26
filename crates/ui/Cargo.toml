@@ -1,0 +1,10 @@
+[package]
+name = "therapon-ui"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[dependencies]
+therapon-core = { workspace = true }
+therapon-elevate = { workspace = true }
+gpui-kit = { workspace = true }

@@ -1,0 +1,19 @@
+[package]
+name = "therapon"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+
+[[bin]]
+name = "therapon"
+path = "src/main.rs"
+
+[dependencies]
+therapon-core = { workspace = true }
+therapon-scm = { workspace = true }
+therapon-ui = { workspace = true }
+gpui-kit = { workspace = true }
+image = { workspace = true }
+
+[build-dependencies]
+winresource = "0.1"

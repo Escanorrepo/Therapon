@@ -1,0 +1,24 @@
+[workspace]
+resolver = "3"
+members = [
+    "crates/core",
+    "crates/elevate",
+    "crates/scm",
+    "crates/ui",
+    "crates/app",
+]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "MIT"
+
+[workspace.dependencies]
+therapon-core = { path = "crates/core" }
+therapon-elevate = { path = "crates/elevate" }
+therapon-scm = { path = "crates/scm" }
+therapon-ui = { path = "crates/ui" }
+
+gpui-kit = "1.1.0"
+windows = "0.62"
+image = { version = "0.25", default-features = false, features = ["png"] }
